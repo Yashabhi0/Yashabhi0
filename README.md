@@ -1,126 +1,118 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0f0f0f,100:1a1200&height=200&section=header&text=Yashwanth%20Abhishek&fontSize=45&fontColor=CC8400&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20Student%20%7C%20AI%20Enthusiast%20%7C%20Building%20Practical%20Projects&descAlignY=58&descAlign=50"/>
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=CC8400&center=true&vCenter=true&width=650&lines=Data+Science+Student;AI+Enthusiast;Web+Developer;Building+Practical+Projects"/>
-</p>
-# 👋 Hi, I'm Yashwanth Abhishek  
+ <div align="center">
 
-🎓 **B.Tech | Data Science & Engineering @ MLRIT**  
-💡 Passionate about **AI, Data Science, and building impactful micro-projects**
+<img src="assets/02-ronin-illustration.png" width="65%" alt="Sumi-e ronin beneath the vermilion sun"/>
 
----
+# YASHWANTH ABHISHEK
 
-# 🚀 About Me  
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=A53A2D&center=true&vCenter=true&width=650&height=45&lines=Data+Science+Undergraduate;Building+AI-powered+Products;Exploring+Agentic+AI+%26+NLP;Turning+Ideas+Into+Working+Systems" alt="Typing animation"/>
+</a>
 
-- 🔭 Currently working on **AI + Web Projects**  
-- 🌱 Learning **Data Analysis, Python, and Machine Learning**   
+[GitHub](https://github.com/Yashabhi0) · [LinkedIn](https://www.linkedin.com/in/yashwanth-abhishek-4626a8323/) · [Email](mailto:yashwanthabhishek05@gmail.com)
+
+</div>
 
 ---
 
-# 🛠️ Tech Stack  
+## About
 
-### 💻 Languages  
+I'm a **B.Tech Data Science undergraduate at MLR Institute of Technology**, interested in building intelligent systems and practical software products.
 
-<p align="center">
+My current interests include **Agentic AI, Natural Language Processing, Data Science, and Software Engineering**.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+I learn by building, experimenting, and solving problems through code.
 
-</p>
+## Featured Projects
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🗄 Databases  
+### RE:EXIST
 
-<p align="center">
+**Agentic AI · Research & Discovery**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+An AI-powered research platform with two foundations:
 
-</p>
+- **BEFORELIFE:** Discovering unresolved problems worth solving.
+- **AFTERLIFE:** Finding abandoned open-source projects worth reviving.
 
----
+Focused on evidence-driven research, agent orchestration, and structured evaluation.
 
-### 🤖 AI / ML Tools
+[View Repository →](https://github.com/Yashabhi0/RE-EXIST)
 
-<p align="center">
+</td>
+<td width="50%" valign="top">
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### MedPFP
 
-</p>
+**NLP · Text Analytics · Healthcare**
 
----
+A healthcare-focused project built around Natural Language Processing and text analytics.
 
-### 📊 Data Science
+[View Repository →](YOUR_MEDPFP_REPOSITORY_URL)
 
-<p align="center">
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+### PRISM
 
-</p>
+**Artificial Intelligence · AI Agent**
 
----
+An AI agent project exploring intelligent workflows.
 
-### 🛠️ Dev Tools
+[View Repository →](YOUR_PRISM_REPOSITORY_URL)
 
-<p align="center">
+</td>
+</tr>
+</table>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+## Tech Stack
 
-</p>
+**Languages**
 
----
+![Python](https://img.shields.io/badge/Python-E9D6B7?style=flat-square&logo=python&logoColor=211A16)
+![C](https://img.shields.io/badge/C-E9D6B7?style=flat-square&logo=c&logoColor=211A16)
 
-# 📌 Featured Projects  
+**AI & Data**
 
-🚀 **[RoastMyStartup](https://github.com/Yashabhi0/RoastMyStartup-main)**  
-→ AI tool that brutally evaluates startup ideas and provides honest feedback  
+![Data Science](https://img.shields.io/badge/Data%20Science-A53A2D?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-A53A2D?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-A53A2D?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-A53A2D?style=flat-square)
 
-📝 **[Notes](https://github.com/Yashabhi0/Notes)**  
-→ Organized collection of technical notes and learning resources  
+**Tools**
 
-💡 **[IdeaForge](https://github.com/Yashabhi0/IDEAFORGE)**  
-→ Generates unique project ideas in just **3 steps**
+![Git](https://img.shields.io/badge/Git-E9D6B7?style=flat-square&logo=git&logoColor=211A16)
+![GitHub](https://img.shields.io/badge/GitHub-E9D6B7?style=flat-square&logo=github&logoColor=211A16)
+![VS Code](https://img.shields.io/badge/VS%20Code-E9D6B7?style=flat-square&logo=visualstudiocode&logoColor=211A16)
+![Cursor](https://img.shields.io/badge/Cursor-E9D6B7?style=flat-square)
 
----
+## Currently Exploring
 
-# 📈 Current Goals  
+- Agentic AI and intelligent systems
+- Applied Data Science and NLP
+- AI-powered product development
+- Software engineering
 
-- 🧑‍💻 Strengthen **Data Analysis & Visualization skills**  
-- 📊 Build **real-world Data Science projects**  
-- 💼 Land an **internship in Data / AI**
+## GitHub Statistics
 
----
+<div align="center">
 
-# 📊 GitHub Activity Graph
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yashabhi0&show_icons=true&hide_border=true&bg_color=E9D6B7&title_color=211A16&text_color=49372A&icon_color=A53A2D" alt="GitHub statistics"/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashabhi0&theme=tokyo-night&hide_border=true"/>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashabhi0&layout=compact&hide_border=true&bg_color=E9D6B7&title_color=211A16&text_color=49372A" alt="Most used languages"/>
 
----
-
-# 🌐 Connect With Me  
-
-🔗 LinkedIn  
-www.linkedin.com/in/yashwanth-abhishek-4626a8323
-
-📧 Email  
-yashwanthabhishek05@gmail.com  
+</div>
 
 ---
 
-<p align="center">
-⭐ <i>Turning ideas into reality through code and data.</i>
-</p>
+<div align="center">
+
+<img src="assets/03-vermilion-seal.png" width="45" alt="Vermilion seal"/>
+
+**Building with curiosity. Improving with every iteration.**
+
+</div>
